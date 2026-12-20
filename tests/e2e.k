@@ -10,5 +10,8 @@ fn main() {
     let bad = graph_walk::walk_nodes(adj[..], 3, 5, 2, 0);
     assert(!bad.ok && bad.rc == 1);
     assert(graph_walk::walk_diagnostic(bad.rc) == "invalid start node or negative walk steps");
+    // edge coverage
+    let r0 = graph_walk::walk_nodes(adj[..], 3, 2, 3, 0);
+    assert(r0.ok && r0.steps_taken == 0 && r0.end_node == 2);
     print("E2E OK");
 }
