@@ -1,7 +1,7 @@
 namespace graph_walk;
 
 import std;
-import .internal.core;
+import .internal.graph_walk_core;
 
 struct WalkResult {
     ok:          bool = false,
@@ -26,7 +26,7 @@ fn walk_nodes(adj: const bool[:], n: i64, start: i64, steps: i64, seed: i64) -> 
         for v in 0..n { if adj[cur * 8 + v] { deg += 1; } }
         if deg == 0 { break; }
         let pick = (seed + s) % deg;
-        cur = core::nth_neighbor(adj, cur, n, pick);
+        cur = graph_walk_core::nth_neighbor(adj, cur, n, pick);
         taken += 1;
     }
     return WalkResult { ok: true, rc: 0, steps_taken: taken, end_node: cur };

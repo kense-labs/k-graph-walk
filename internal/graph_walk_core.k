@@ -1,4 +1,4 @@
-namespace core;
+namespace graph_walk_core;
 
 import std;
 
