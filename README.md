@@ -1,6 +1,6 @@
 # k-graph-walk
 
-K0774 · 随机游走 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0774 · 随机游走 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 确定性种子图随机游走器，从起点出发按种子选取出边推进至多 steps 步，遇无出边汇点安全停步。
 
@@ -11,7 +11,7 @@ K0774 · 随机游走 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import graph_walk;`：
 
 ```sh
-k add kense-labs/k-graph-walk --version "^0.1.0"
+k add kense-labs/k-graph-walk --version "^0.1.1"
 k lock
 k audit
 ```
